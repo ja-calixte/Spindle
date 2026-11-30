@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="{{THEME}}" data-accent="{{ACCENT}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spindle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 5v10.5M7.5 11l4.5 4.5 4.5-4.5M6.5 19.5h11"/></svg>
+      </div>
+      <div class="brand-name">Spindle</div>
+    </div>
+    <nav class="nav" aria-label="Main">
+      <button class="nav-item active" data-action="nav" data-view="home" title="Home (Ctrl+1)">
+        <i data-icon="home"></i><span>Home</span>
+      </button>
+      <button class="nav-item" data-action="nav" data-view="queue" title="Queue (Ctrl+2)">
+        <i data-icon="layers"></i><span>Queue</span><b class="nav-badge" id="queue-badge" hidden>0</b>
+      </button>
+      <button class="nav-item" data-action="nav" data-view="history" title="History (Ctrl+3)">
+        <i data-icon="history"></i><span>History</span>
+      </button>
+      <button class="nav-item" data-action="nav" data-view="settings" title="Settings (Ctrl+4)">
+        <i data-icon="sliders"></i><span>Settings</span><b class="nav-dot" id="settings-dot" hidden></b>
+      </button>
+    </nav>
+    <div class="side-spacer"></div>
+    <div class="side-card" id="side-storage" hidden></div>
+    <div class="theme-switch" id="theme-switch" role="radiogroup" aria-label="Theme">
+      <button data-action="theme" data-value="light" title="Light" role="radio"><i data-icon="sun"></i></button>
+      <button data-action="theme" data-value="dark" title="Dark" role="radio"><i data-icon="moon"></i></button>
+      <button data-action="theme" data-value="system" title="Match Windows" role="radio"><i data-icon="monitor"></i></button>
+    </div>
+  </aside>
+
+  <main class="main" id="main">
+    <section class="view" id="view-home"></section>
+    <section class="view" id="view-queue" hidden></section>
+    <section class="view" id="view-history" hidden></section>
+    <section class="view" id="view-settings" hidden></section>
+  </main>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div id="modal-root"></div>
+<div id="menu-root"></div>
+
+<div class="drop" id="drop" hidden>
+  <div class="drop-box">
+    <div class="drop-icon"><i data-icon="download"></i></div>
+    <h2>Drop to download</h2>
+    <p>Links dragged from your browser work great.</p>
+  </div>
+</div>
+
+<div class="boot" id="boot">
+  <div class="logo boot-logo" aria-hidden="true">
+    <svg viewBox="0 0 24 24"><path d="M12 5v10.5M7.5 11l4.5 4.5 4.5-4.5M6.5 19.5h11"/></svg>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

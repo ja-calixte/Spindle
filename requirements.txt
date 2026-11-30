@@ -1,0 +1,4 @@
+# What Spindle needs to run from source (py spindle.py).
+# build.bat installs these plus PyInstaller.
+yt-dlp[default]>=2026.1
+pywebview>=6

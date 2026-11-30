@@ -1,0 +1,9 @@
+# Keep line endings consistent for everyone.
+* text=auto eol=lf
+
+# Batch files need Windows line endings to run correctly.
+*.bat text eol=crlf
+
+*.ico binary
+*.png binary
+*.jpg binary
